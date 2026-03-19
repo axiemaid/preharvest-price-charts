@@ -1,0 +1,7 @@
+{
+  "seedling_tracker_dir": "../seedling-tracker",
+  "price_predictor_dir": "../preharvest-price-predictor",
+  "chart_line_color": [0, 255, 0],
+  "chart_bg_alpha": 0.6,
+  "skip_zero_crops": true
+}
